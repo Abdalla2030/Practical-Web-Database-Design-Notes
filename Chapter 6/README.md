@@ -219,14 +219,6 @@ WHERE ProdID = ?;
 
 Bind the authorized order ID, selected quantity, calculated tax, and selected product ID in that order. For example, `100`, `2`, `0.00`, and `TSHIRT0010` insert one item for order 100 if that product exists. The statement copies price, discount, and shipping from the product row. A missing product yields zero inserted rows. If the pair already exists, another insert violates the composite key. A cart that increases the quantity must update the existing line.
 
-## References for implementation updates
-
-- [Microsoft SQL Server date and time types](https://learn.microsoft.com/en-us/sql/t-sql/data-types/datetime-transact-sql)
-- [Microsoft SQL Server IDENTITY](https://learn.microsoft.com/en-us/sql/t-sql/statements/create-table-transact-sql-identity-property)
-- [MySQL 8.4 CHAR and VARCHAR](https://dev.mysql.com/doc/refman/8.4/en/char.html)
-- [OWASP Password Storage](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html)
-- [OWASP SQL Injection Prevention](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html)
-
 ## Review checklist
 
 - [ ] Explain how the target engine affects the final DDL.
